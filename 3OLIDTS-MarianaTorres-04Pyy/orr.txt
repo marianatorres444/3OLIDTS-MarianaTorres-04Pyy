@@ -1,0 +1,18 @@
+Nombres: owoo
+Apellidos: poop
+Edad: 23anos
+Estatura: 235
+Telefonos: 12241423
+
+Nombres: Mariana
+Apellidos: Torres
+Edad: 19anos
+Estatura: 170
+Telefonos: 9611692175
+
+Nombres: 
+Apellidos: 
+Edad: anos
+Estatura: 
+Telefonos: 
+

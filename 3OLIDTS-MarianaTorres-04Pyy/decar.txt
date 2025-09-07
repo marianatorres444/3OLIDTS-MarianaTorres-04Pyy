@@ -1,0 +1,12 @@
+Nombres: decar
+Apellidos: torres
+Edad: 76anos
+Estatura: 3445
+Telefonos: 123
+
+Nombres: tpm
+Apellidos: ddd
+Edad: 22anos
+Estatura: 2334
+Telefonos: 23i04801
+
