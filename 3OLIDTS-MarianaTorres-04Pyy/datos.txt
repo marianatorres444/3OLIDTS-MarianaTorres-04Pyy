@@ -1,0 +1,42 @@
+Nombres: Mariana
+Apellidos: Torres
+Edad: 19 anos
+Estatura: 170 cm
+Telefono: 9611692175
+Genero: Mujer
+
+Nombres: mmm
+Apellidos: ajajaja
+Edad: 19 anos
+Estatura: 180 cm
+Telefono: 1234556789
+Genero: Mujer
+
+Nombres: jfjfjf
+Apellidos: sdflkfhjawd
+Edad: 89 anos
+Estatura: 190 cm
+Telefono: 0987654321
+Genero: Hombre
+
+Nombres: kaka
+Apellidos: lolo
+Edad: 46 anos
+Estatura: 1.98 cm
+Telefono: 1234567899
+Genero: Hombre
+
+Nombres: rocky
+Apellidos: balboa
+Edad: 50 anos
+Estatura: 1.90 cm
+Telefono: 4455667788
+Genero: Hombre
+
+Nombres: David
+Apellidos: Bowie
+Edad: 40 anos
+Estatura: 1.70 cm
+Telefono: 1122334455
+Genero: Hombre
+
